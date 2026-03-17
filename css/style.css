@@ -1,0 +1,149 @@
+body
+{
+    background-color: white;
+    font-family: Arial, sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+header
+{
+    background-color: black;
+    color: antiquewhite;
+    display: flex;
+    align-items: center;
+    align-content: end;
+    width: 100%;
+}
+
+header img
+{
+    height: auto;
+    width: 20%;
+    margin-right: 60%;
+}
+
+header a
+{
+    color:antiquewhite;
+    text-decoration:white;
+    margin: 0;
+    justify-content: center; 
+}
+
+main
+{
+    justify-content: center;
+    align-content: center;
+}
+
+.hero
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2rem;
+    margin: 5% 5%;
+}
+
+.hero-text
+{
+    flex: 1 1 320px;
+    min-width: 260px;
+}
+
+.panda-image
+{
+    margin: 15% 0;
+    flex: 0 0 40%;
+    max-width: 420px;
+    width: 150%;
+    height: auto;
+}
+
+main > div
+{
+    margin-top: 5%;
+    margin-left: 5%;
+}
+
+main p
+{
+    margin: 0 5% 2% 5%;
+    font-size: 1.2em;
+    color: black;
+}
+
+
+main img
+{
+    margin: 2% 5%;
+    width: 90%;
+    height: auto;
+}
+
+main section
+{
+    margin: 0 5%;
+    font-size: 1.2em;
+    color: black;
+}
+
+main ol
+{
+    margin: 0.5% 5% 2% 5%;
+    padding-left: 1.5em;
+    font-size: 1em;
+    line-height: 1.4;
+    color: black;
+    max-width: 90%;
+}
+
+ol > img
+{
+    display: flex;
+    width: 30%;
+    height: auto;
+    margin: 1% 0;
+}
+
+
+
+main h1
+{
+    margin: 5% 5%;
+    font-size: 2em;
+    font-family: 'Baloo 2', cursive;
+}
+
+main h3
+{
+    margin: 3% 5% 0.5% 5%;
+    font-size: 1.4em;
+    font-family: 'Baloo 2', cursive;
+}
+
+.formularioContato
+{
+    display: flex;
+    flex-direction: column;
+    margin: 5% 5%;
+}
+
+footer
+{
+    background-color: black;
+    color: antiquewhite;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    width: 100%;
+    padding: 20px 0; 
+
+}
+
+footer p
+{
+    margin: 0 auto;
+}
